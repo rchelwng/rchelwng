@@ -1,10 +1,10 @@
 ## Hi, I'm Rachel! 👋
 
-🎓 **MS Data Science @ Columbia University** | **BS Applied Mathematics & Economics @ Stony Brook University**
+**MS Data Science @ Columbia University** | **BS Applied Mathematics & Economics @ Stony Brook University**
 
 I'm interested in applying data science, statistical modeling, and machine learning to understand complex problems, uncover patterns, and generate meaningful insights.
 
-### 💻 Background
+### Background
 
 My experience spans data analytics, research, and data engineering, including:
 - Working with large-scale datasets and conducting statistical analyses
@@ -13,7 +13,7 @@ My experience spans data analytics, research, and data engineering, including:
 
 **Tools & Technologies:** Python, R, SQL
 
-### 🔍 Interests
+### Interests
 
 I'm interested in how data can help explain patterns in people's behavior and the factors behind real-world trends. I enjoy working with messy datasets, asking questions that aren't immediately obvious, and figuring out how to investigate them through statistical analysis and modeling!
 
